@@ -82,6 +82,7 @@ function selectBook(book) {
                 <h4 class="book-tbr">TBR: ${book.tbr}</h4>
                 <p class="book-description">${book.description}</p>
 			</section>
+        </section>
 	`;
 }
 
