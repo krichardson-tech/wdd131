@@ -77,7 +77,7 @@ function selectBook(book) {
                 <h2 class="book-author">by ${book.author}</h2>
                 <h3 class="book-series">Series: ${book.series}</h3>
                 <h3 class="book-genre">Genre(s): ${genreButtons}</h3>
-                <h4 class="book-got-date">Got Date: ${book.got_date}</h4>
+                <h4 class="book-got-date">Ownership Date: ${book.got_date}</h4>
                 <h4 class="book-format">Format: ${book.book_format}</h4>
                 <h4 class="book-tbr">TBR: ${book.tbr}</h4>
                 <p class="book-description">${book.description}</p>
