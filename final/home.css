@@ -220,3 +220,14 @@ footer {
         text-align: left;
     }
 }
+
+/* -----------------------------ADD-------------------------------- */
+.add-book {
+  margin-left: auto;
+  padding: 0.50rem 1rem;
+  border-radius: 50px;
+  color: white;
+  background-color: #B9684E;
+  border: none;
+  font-size: .90rem;
+}

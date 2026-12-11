@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Library</title>
+    <link rel="stylesheet" href="home.css"/>
+    <script src="add.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="home.html">
+            <img class="logo" src="images/myLibraryLogo.png" alt="library_logo"/>
+        </a>
+        <section class="header-text">
+            <h1>My Library</h1>
+            <h2>A Collection of Books</h2>
+        </section> 
+    </header>
+
+    <main>
+        <h1>Add Your Book</h1>
+        <form id="bookForm">
+            <div class="field">
+                <label for="title">Book Title</label>
+                <input id="title" name="title" type="text" required />
+            </div>
+
+            <div class="field">
+                <label for="author">Author</label>
+                <input id="author" name="author" type="text" required />
+            </div>
+            
+            <div class="field full">
+                <label for="series">Series</label>
+                <input id="series" name="series" type="text" />
+            </div>
+            <fieldset class="full-genre-group">
+                <legend>Tags</legend>
+
+                <div class="genre-grid">
+                    <label><input type="checkbox" name="tags" value="Fiction" /> Fiction</label>
+                    <label><input type="checkbox" name="tags" value="Non-Fiction" /> Non-Fiction</label>
+                    <label><input type="checkbox" name="tags" value="Science Fiction" /> Science Fiction</label>
+                    <label><input type="checkbox" name="tags" value="Fantasy" /> Fantasy</label>
+                    <label><input type="checkbox" name="tags" value="Mystery" /> Mystery</label>
+                    <label><input type="checkbox" name="tags" value="Romance" /> Romance</label>
+                    <label><input type="checkbox" name="tags" value="Thriller" /> Thriller</label>
+                    <label><input type="checkbox" name="tags" value="Biography" /> Biography</label>
+                    <label><input type="checkbox" name="tags" value="History" /> History</label>
+                    <label><input type="checkbox" name="tags" value="Self-Help" /> Self-Help</label> 
+                    <label><input type="checkbox" name="tags" value="Action" /> Action</label> 
+                    <label><input type="checkbox" name="tags" value="Crime" /> Crime</label> 
+                    <label><input type="checkbox" name="tags" value="Fairytale" /> Fairytale</label>
+                    <label><input type="checkbox" name="tags" value="Horror" /> Horror</label>  
+                    <label><input type="checkbox" name="tags" value="Adventure" /> Adventure</label> 
+                    <label><input type="checkbox" name="tags" value="Historical Fiction" /> Historical Fiction</label>
+                    <label><input type="checkbox" name="tags" value="Contemporary Fiction" /> Contemporary Fiction</label>
+                    <label><input type="checkbox" name="tags" value="Literary Fiction" /> Literary Fiction</label>
+                    <label><input type="checkbox" name="tags" value="Dystopian" /> Dystopian</label>
+                    <label><input type="checkbox" name="tags" value="Paranormal" /> Paranormal</label>
+                    <label><input type="checkbox" name="tags" value="Suspense" /> Suspense</label>
+                    <label><input type="checkbox" name="tags" value="True Crime" /> True Crime</label>
+                    <label><input type="checkbox" name="tags" value="Memoir" /> Memoir</label>
+                    <label><input type="checkbox" name="tags" value="Poetry" /> Poetry</label>
+                    <label><input type="checkbox" name="tags" value="Drama" /> Drama</label>
+                    <label><input type="checkbox" name="tags" value="Graphic Novel" /> Graphic Novel</label>
+                    <label><input type="checkbox" name="tags" value="Children's" /> Children's</label>
+                    <label><input type="checkbox" name="tags" value="Young Adult" /> Young Adult</label>
+                    <label><input type="checkbox" name="tags" value="Middle Grade" /> Middle Grade</label>
+                    <label><input type="checkbox" name="tags" value="Cookbook" /> Cookbook</label>
+                    <label><input type="checkbox" name="tags" value="Religion/Spirituality" /> Religion/Spirituality</label>
+                    <label><input type="checkbox" name="tags" value="Health/Fitness" /> Health/Fitness</label>
+                    <label><input type="checkbox" name="tags" value="Business" /> Business</label>
+                    <label><input type="checkbox" name="genre" value="Retelling" /> Retelling</label>
+                </div>
+            </fieldset>
+            
+            <div class="field">
+                <label for="ownership-date">Ownership Date</label>
+                <input id="ownership-date" name="ownership-date" type="date" required />
+            </div>
+            <div class="field">
+                <label for="format">Format</label>
+                <select
+                id="format"
+                name="format"
+                aria-controls="idContainer"
+                required
+                >
+                <option value="">Choose one</option>
+                <option value="student">Physical</option>
+                <option value="guest">Digital</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="tbr">TBR</label>
+                <select
+                id="tbr"
+                name="tbr"
+                aria-controls="idContainer"
+                required
+                >
+                <option value="">Choose one</option>
+                <option value="student">True</option>
+                <option value="guest">False</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="description">Description</label>
+                <input id="description" name="description" type="text" required />
+            </div>
+
+            <button class="add-book" type="submit">Add Book</button>
+        </form>
+        <section id="output" aria-live="polite"></section>
+    </main>
+    <footer>
+        <nav class="footer-links">
+            <a href="https://krichardson-tech.github.io/wdd131/final/home.html">Home</a>
+            <a href="https://krichardson-tech.github.io/wdd131/final/add.html">Add Book</a>
+        </nav>
+        <img class="flogo" src="images/myLibraryLogo.png" alt="logo"/>
+    </footer>
+</body>
+</html>
