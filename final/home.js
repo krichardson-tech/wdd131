@@ -8,7 +8,7 @@ const books = [
         title: "Splintered",
         author: "A. G. Howard",
         series: "The Splintered Series",
-        genre: ["Fantasy", "Romance", "Horror", "Fairytale Retelling"],
+        genre: ["Fantasy", "Romance", "Horror", "Fairytale", "Retelling"],
         got_date: "2023/12/25",
         book_format: "Physical",
         tbr: false,
@@ -76,7 +76,7 @@ function selectBook(book) {
                 <h2 class="book-title">${book.title}</h2>
                 <h2 class="book-author">by ${book.author}</h2>
                 <h3 class="book-series">Series: ${book.series}</h3>
-                <h3 class="book-genre">Genre(s): ${genreButtons}</h3>
+                <h3 class="book-genre">Tag(s): ${genreButtons}</h3>
                 <h4 class="book-got-date">Ownership Date: ${book.got_date} | Format: ${book.book_format} | TBR: ${book.tbr}</h4>
                 <p class="book-description">${book.description}</p>
 			</section>
