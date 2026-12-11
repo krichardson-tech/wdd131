@@ -9,7 +9,7 @@ const books = [
         author: "A. G. Howard",
         series: "The Splintered Series",
         genre: ["Fantasy", "Romance", "Horror", "Fairytale Retelling"],
-        got_date: "2023-12-25",
+        got_date: "2023/12/25",
         book_format: "Physical",
         tbr: false,
         description: "Welcome to the real Wonderland… Alyssa Gardner hears the whispers of bugs and flowers—precisely the affliction that landed her mother in a mental hospital years before. This family curse stretches back to their ancestor Alice Liddell, the real-life inspiration for Alice’s Adventures in Wonderland. When Alyssa learns that what everyone thought was fiction is based in terrifying reality, she steps into the rabbit hole to a place far darker and more twisted than Lewis Carroll ever let on. Join Alyssa’s own thrilling adventures as she drains an ocean of Alice’s tears, wakes the slumbering tea party, and subdues a vicious bandersnatch in hopes to fix Alice’s mistakes and save her family, her friends, and all of Wonderland."
@@ -20,7 +20,7 @@ const books = [
         author: "Torquemada",
         series: "N/A",
         genre: ["Mystery", "Crime", "Thriller"],
-        got_date: "2024-12-25",
+        got_date: "2024/12/25",
         book_format: "Physical",
         tbr: true,
         description: `Six murders. One hundred pages. Millions of possible combinations. But only one is correct. Can you solve Torquemada's murder mystery?
@@ -38,7 +38,7 @@ const books = [
         author: "Sarah Beth Durst",
         series: "The Queens of Renthia Series",
         genre: ["Fantasy", "Romance", "Action", "Adventure"],
-        got_date: "2025-10-14",
+        got_date: "2025/10/14",
         book_format: "Physical",
         tbr: true,
         description: `Everything has a spirit: the willow tree with leaves that kiss the pond, the stream that feeds the river, the wind that exhales fresh snow . . .
