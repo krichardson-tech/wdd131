@@ -173,6 +173,10 @@ main {
     display: none;
 }
 
+.book-description {
+    white-space: pre-line;
+}
+
 /* footer */
 footer {
     background-color: #F6EBD8;
@@ -197,6 +201,21 @@ footer {
 }
 
 /* ------------------------------------------------------------- */
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 1000px) {
+    .book-info {
+        flex-direction: row;
+        gap: 1.5em;
+    }
 
+    .book-image {
+        width: 45%;
+    }
+
+    .book-got-date, .book-format, .book-tbr, .book-description {
+        display: block;
+    }
+
+    .book-description {
+        text-align: left;
+    }
 }
