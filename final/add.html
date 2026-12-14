@@ -73,43 +73,47 @@
                     <label><input type="checkbox" name="tags" value="Health/Fitness" /> Health/Fitness</label>
                     <label><input type="checkbox" name="tags" value="Business" /> Business</label>
                     <label><input type="checkbox" name="genre" value="Retelling" /> Retelling</label>
+                    <label><input type="checkbox" name="tags" value="Western" /> Western</label>
+                    <label><input type="checkbox" name="tags" value="Comedy" /> Comedy</label>
                 </div>
             </fieldset>
             
-            <div class="field">
-                <label for="ownership-date">Ownership Date</label>
-                <input id="ownership-date" name="ownership-date" type="date" required />
-            </div>
-            <div class="field">
-                <label for="format">Format</label>
-                <select
-                id="format"
-                name="format"
-                aria-controls="idContainer"
-                required
-                >
-                <option value="">Choose one</option>
-                <option value="student">Physical</option>
-                <option value="guest">Digital</option>
-                </select>
-            </div>
-            <div class="field">
-                <label for="tbr">TBR</label>
-                <select
-                id="tbr"
-                name="tbr"
-                aria-controls="idContainer"
-                required
-                >
-                <option value="">Choose one</option>
-                <option value="student">True</option>
-                <option value="guest">False</option>
-                </select>
+            <div class="personal-details">
+                <div class="field">
+                    <label for="ownership-date">Ownership Date:</label>
+                    <input id="ownership-date" name="ownership-date" type="date" required />
+                </div>
+                <div class="field">
+                    <label for="format">Book Format:</label>
+                    <select
+                    id="format"
+                    name="format"
+                    aria-controls="idContainer"
+                    required
+                    >
+                    <option value="">Choose one</option>
+                    <option value="student">Physical</option>
+                    <option value="guest">Digital</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="tbr">TBR Status:</label>
+                    <select
+                    id="tbr"
+                    name="tbr"
+                    aria-controls="idContainer"
+                    required
+                    >
+                    <option value="">Choose one</option>
+                    <option value="student">True</option>
+                    <option value="guest">False</option>
+                    </select>
+                </div>
             </div>
 
             <div class="field">
                 <label for="description">Description</label>
-                <input id="description" name="description" type="text" required />
+                <textarea id="description" name="description" rows="4" required></textarea>
             </div>
 
             <button class="add-book" type="submit">Add Book</button>
