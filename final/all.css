@@ -108,7 +108,10 @@ main {
 }
 
 .book-image {
-    width: 75%;
+    max-width: 400px;
+    max-height: 530px;
+    width: auto;
+    height: auto;
     border: 3px solid #304B3B;
     align-self: center;
 }
@@ -209,7 +212,8 @@ footer {
     }
 
     .book-image {
-        width: 45%;
+        max-width: 500%;
+        max-height: 630px;
     }
 
     .book-got-date, .book-format, .book-tbr, .book-description {
