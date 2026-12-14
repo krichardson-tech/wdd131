@@ -72,7 +72,7 @@
                     <label><input type="checkbox" name="tags" value="Religion/Spirituality" /> Religion/Spirituality</label>
                     <label><input type="checkbox" name="tags" value="Health/Fitness" /> Health/Fitness</label>
                     <label><input type="checkbox" name="tags" value="Business" /> Business</label>
-                    <label><input type="checkbox" name="genre" value="Retelling" /> Retelling</label>
+                    <label><input type="checkbox" name="tags" value="Retelling" /> Retelling</label>
                     <label><input type="checkbox" name="tags" value="Western" /> Western</label>
                     <label><input type="checkbox" name="tags" value="Comedy" /> Comedy</label>
                 </div>
@@ -92,8 +92,8 @@
                     required
                     >
                     <option value="">Choose one</option>
-                    <option value="student">Physical</option>
-                    <option value="guest">Digital</option>
+                    <option value="physical">Physical</option>
+                    <option value="digital">Digital</option>
                     </select>
                 </div>
                 <div class="field">
@@ -105,8 +105,8 @@
                     required
                     >
                     <option value="">Choose one</option>
-                    <option value="student">True</option>
-                    <option value="guest">False</option>
+                    <option value="true">True</option>
+                    <option value="false">False</option>
                     </select>
                 </div>
             </div>
@@ -118,7 +118,7 @@
 
             <div class="field">
                 <label for="image">Book Cover URL</label>
-                <input id="image" name="image" type="text" required />
+                <input id="image" name="image" type="url" required />
             </div>
 
             <button class="add-book" type="submit">Add Book</button>

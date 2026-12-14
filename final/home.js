@@ -48,6 +48,11 @@ const books = [
         With the position so precarious, young women are chosen to train as heirs. Daleina, a seemingly quiet academy student, is under no illusions as to her claim to the throne, but simply wants to right the wrongs that have befallen the land. Ven, a disgraced champion, has spent his exile secretly fighting against the growing number of spirit attacks. Joining forces, these daring partners embark on a treacherous quest to find the source of the spirits’ restlessness—a journey that will test their courage and trust, and force them to stand against both enemies and friends to save their land . . .  before it’s bathed in blood.`
     }
 ]
+//local storage so it can connect to add.js
+const savedBooks =
+  JSON.parse(localStorage.getItem("books")) || [];
+
+const allBooks = [...books, ...savedBooks];
 
 function searchBooks(list, query){
 	function searchCallback(book) {
@@ -84,12 +89,12 @@ function selectBook(book) {
 	`;
 }
 
-const randomBook = Math.floor(Math.random() * books.length);
-displayBooks([books[randomBook]]);
+const randomBook = Math.floor(Math.random() * allBooks.length);
+displayBooks([allBooks[randomBook]]);
 
 searchButton.addEventListener("click", () => {
 	const query = searchInput.value;
-	const results = searchBooks(books, query);
+	const results = searchBooks(allBooks, query);
 
 	results.sort((a,b) => a.title.toLowerCase().localeCompare(b.title.toLowerCase()));
 	
